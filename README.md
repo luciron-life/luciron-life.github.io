@@ -2,4 +2,4 @@
 
 풀 수 없는 매듭은 단칼에 끊는다.
 
-https://asta-story.github.io
+https://luciron-life.github.io
