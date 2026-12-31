@@ -664,6 +664,15 @@ html[lang="ja"] :is(h1,h2,h3,.tag,.eyebrow,.tool b,.mi b,.pill,.chip,.ccard b,.g
   </div>
 </section>
 
+<section class="comm" id="collab">
+  <div class="wrap">
+    <div class="box">
+      <div class="txt"><div class="eyebrow rv">🤝 協業・広告</div><h2 class="rv d1">ブランドを<wbr>LUCIRONの<br>アプリの中へ</h2><p class="rv d2">キャラクター、ショップとコミュニティの広告、家具と背景、称号まで。毎日使うアプリの中で、ブランドに出会えます。</p><a class="btn btn-dark rv d2" href="collab.html">協業・広告を見る</a></div>
+      <img class="promo-img rv d1" src="../img/app/room-square-1228.webp" width="716" height="716" alt="アプリのマイルーム — ソファ、照明、ビーズクッション、茶卓を置いたカフェ風の部屋の例" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
 <section class="ch" id="channels">
   <div class="wrap">
     <div class="sec-h"><div class="eyebrow rv">📣 LUCIRONのチャンネル</div><h2 class="rv d1">LUCIRONをもっと身近に</h2><p class="rv d2">ルーティンのコツや自己成長のストーリーを、動画・記事・写真で。</p></div>
@@ -688,7 +697,7 @@ html[lang="ja"] :is(h1,h2,h3,.tag,.eyebrow,.tool b,.mi b,.pill,.chip,.ccard b,.g
       <details><summary>どの端末で使えますか？</summary><div class="a">Androidアプリで使えます。iPhoneアプリはまだありません。</div></details>
       <details><summary>どの言語で使えますか？</summary><div class="a">韓国語、英語、日本語、スペイン語、ポルトガル語、インドネシア語に対応しています。</div></details>
       <details><summary>アカウントと記録を削除したい</summary><div class="a">アプリの設定画面で「アカウント退会」をタップすると削除をリクエストできます。30日間は再ログインでアカウントを復元でき、その後は記録と写真がすべて削除されます。ログインできない場合は、登録したメールアドレスから <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%89%8A%E9%99%A4">buildup74.official@gmail.com</a> までご連絡ください。詳しくは<a href="../privacy.html">プライバシーポリシー</a>（韓国語）をご覧ください。</div></details>
-      <details><summary>お問い合わせや提携の連絡先は？</summary><div class="a">InstagramのDM、または <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">buildup74.official@gmail.com</a> までご連絡ください。</div></details>
+      <details><summary>お問い合わせや提携の連絡先は？</summary><div class="a">協業・広告のご提案は<a href="collab.html">協業・広告</a>ページからお送りください。その他のお問い合わせは、InstagramのDM、または <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">buildup74.official@gmail.com</a> までご連絡ください。</div></details>
     </div>
   </div>
 </section>
@@ -742,6 +751,7 @@ const CONFIG = {
     privacy: "../privacy.html",
     terms: "../terms.html",
     brand: "brand.html",
+    collab: "collab.html",
     faq: "#faq",
     contact: "mailto:buildup74.official@gmail.com?subject=" + encodeURIComponent("[LUCIRON] お問い合わせ")
   }
@@ -752,7 +762,7 @@ document.querySelectorAll("[data-app]").forEach(a => a.href = appURL);
 
 /* 도구 목록: [이모지, 이름, 3D 아이콘 파일 이름(img/tools/)] — 아이콘이 없거나 못 불러오면 이모지가 보여요 */
 const TOOLS = [
-  ["🏃","運動・<wbr>ストレッチ","workout"],
+  ["🏃","運動","workout"],
   ["📚","読書記録","reading"],
   ["💰","家計簿","ledger"],
   ["📔","日記帳","journal"],
@@ -808,7 +818,7 @@ vids.addEventListener("click", e => {
 }
 
 const legal = document.getElementById("legal");
-[["faq","よくある質問"],["brand","ブランドストーリー"],["privacy","プライバシーポリシー（韓国語）"],["terms","利用規約（韓国語）"],["contact","お問い合わせ"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
+[["faq","よくある質問"],["brand","ブランドストーリー"],["collab","協業・広告"],["privacy","プライバシーポリシー（韓国語）"],["terms","利用規約（韓国語）"],["contact","お問い合わせ"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 const hdr=document.getElementById("hdr");

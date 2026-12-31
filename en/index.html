@@ -664,6 +664,15 @@ html[lang="ja"] :is(h1,h2,h3,.tag,.eyebrow,.tool b,.mi b,.pill,.chip,.ccard b,.g
   </div>
 </section>
 
+<section class="comm" id="collab">
+  <div class="wrap">
+    <div class="box">
+      <div class="txt"><div class="eyebrow rv">🤝 Partnerships &amp; ads</div><h2 class="rv d1">Bring your brand<br>inside LUCIRON</h2><p class="rv d2">Characters, shop and community ads, furniture and backgrounds, and profile titles. Let people meet your brand in an app they use every day.</p><a class="btn btn-dark rv d2" href="collab.html">See partnerships &amp; ads</a></div>
+      <img class="promo-img rv d1" src="../img/app/room-square-1228.webp" width="716" height="716" alt="My room in the app — sample café room with a sofa, lights, a beanbag and a tea table" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
 <section class="ch" id="channels">
   <div class="wrap">
     <div class="sec-h"><div class="eyebrow rv">📣 LUCIRON channels</div><h2 class="rv d1">Stay close to LUCIRON</h2><p class="rv d2">Routine tips and self-growth stories in videos, posts and photos.</p></div>
@@ -688,7 +697,7 @@ html[lang="ja"] :is(h1,h2,h3,.tag,.eyebrow,.tool b,.mi b,.pill,.chip,.ccard b,.g
       <details><summary>Which devices does it work on?</summary><div class="a">LUCIRON is available as an Android app. There is no iPhone app yet.</div></details>
       <details><summary>Which languages are supported?</summary><div class="a">Korean, English, Japanese, Spanish, Portuguese and Indonesian.</div></details>
       <details><summary>How do I delete my account and data?</summary><div class="a">In the app, go to Settings and tap "Delete account" to request deletion. For 30 days you can sign back in to restore your account; after that, your records and photos are permanently deleted. If you can't sign in, email <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20Account%20deletion">buildup74.official@gmail.com</a> from the address you signed up with. Details are in our <a href="../privacy.html">Privacy Policy</a> (Korean).</div></details>
-      <details><summary>How can I contact you or propose a partnership?</summary><div class="a">Send us a DM on Instagram or email <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20Inquiry">buildup74.official@gmail.com</a>.</div></details>
+      <details><summary>How can I contact you or propose a partnership?</summary><div class="a">Send partnership and ad proposals from the <a href="collab.html">Partnerships &amp; ads</a> page. For anything else, send us a DM on Instagram or email <a href="mailto:buildup74.official@gmail.com?subject=%5BLUCIRON%5D%20Inquiry">buildup74.official@gmail.com</a>.</div></details>
     </div>
   </div>
 </section>
@@ -742,6 +751,7 @@ const CONFIG = {
     privacy: "../privacy.html",
     terms: "../terms.html",
     brand: "brand.html",
+    collab: "collab.html",
     faq: "#faq",
     contact: "mailto:buildup74.official@gmail.com?subject=" + encodeURIComponent("[LUCIRON] Inquiry")
   }
@@ -752,7 +762,7 @@ document.querySelectorAll("[data-app]").forEach(a => a.href = appURL);
 
 /* 도구 목록: [이모지, 이름, 3D 아이콘 파일 이름(img/tools/)] — 아이콘이 없거나 못 불러오면 이모지가 보여요 */
 const TOOLS = [
-  ["🏃","Workout & stretching","workout"],
+  ["🏃","Workout","workout"],
   ["📚","Reading log","reading"],
   ["💰","Budget tracker","ledger"],
   ["📔","Journal","journal"],
@@ -808,7 +818,7 @@ vids.addEventListener("click", e => {
 }
 
 const legal = document.getElementById("legal");
-[["faq","FAQ"],["brand","The LUCIRON story"],["privacy","Privacy Policy (Korean)"],["terms","Terms of Use (Korean)"],["contact","Contact"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
+[["faq","FAQ"],["brand","The LUCIRON story"],["collab","Partnerships & ads"],["privacy","Privacy Policy (Korean)"],["terms","Terms of Use (Korean)"],["contact","Contact"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 const hdr=document.getElementById("hdr");

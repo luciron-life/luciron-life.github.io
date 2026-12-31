@@ -629,6 +629,7 @@ const CONFIG = {
     privacy: "../privacy.html",
     terms: "../terms.html",
     brand: "brand.html",
+    collab: "collab.html",
     faq: "./#faq",
     contact: "mailto:buildup74.official@gmail.com?subject=" + encodeURIComponent("[LUCIRON] お問い合わせ")
   }
@@ -674,7 +675,7 @@ vids.addEventListener("click", e => {
 }
 
 const legal = document.getElementById("legal");
-[["faq","よくある質問"],["brand","ブランドストーリー"],["privacy","プライバシーポリシー（韓国語）"],["terms","利用規約（韓国語）"],["contact","お問い合わせ"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
+[["faq","よくある質問"],["brand","ブランドストーリー"],["collab","協業・広告"],["privacy","プライバシーポリシー（韓国語）"],["terms","利用規約（韓国語）"],["contact","お問い合わせ"]].forEach(([k,t])=>{const u=CONFIG.legal[k];if(!u)return;const a=document.createElement("a");a.href=u;a.textContent=t;if(k==="privacy")a.style.fontWeight="700";legal.appendChild(a);});
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 const hdr=document.getElementById("hdr");
